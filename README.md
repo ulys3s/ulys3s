@@ -26,10 +26,28 @@
 
 ---
 
-### Proyectos destacados
+### 🚀 Proyecto principal: NodOpera
+
+**[NodOpera](https://nodopera.com)** es mi empresa de tecnología para pymes en México: montamos el sistema de gestión
+(ventas, inventario, compras, facturación y clientes), migramos datos sin pérdidas y automatizamos la atención.
+Todo corre en infraestructura propia con Docker y Cloudflare Tunnel.
+
+| Pieza | Qué es | Stack |
+|---|---|---|
+| 🎫 **[Portal de soporte](https://github.com/ulys3s/nodopera-portal)** | Módulo propio sobre Odoo 19: tickets, inventario de equipos y servicios por cliente, con publicación en un comando y rollback automático. En producción en portal.nodopera.com. | Odoo 19 · Python · PostgreSQL · Docker |
+| 💬 **[Bot de WhatsApp](https://github.com/ulys3s/nodopera-whatsapp)** | Bot que toma pedidos y agenda citas por WhatsApp y envía los prospectos por correo. | n8n · WhatsApp Cloud API · Docker · Node.js |
+| 🔄 **[Migración Bizone → Odoo](https://github.com/ulys3s/bizone-odoo-migration)** | Patrón con el que migré más de 36M registros de un ERP legado a Odoo: limpieza, deduplicación por RFC, carga idempotente y conciliación. Datos ficticios. | Python · Firebird · Odoo XML-RPC · PostgreSQL |
+
+### Otros proyectos
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| 🤖 **[RoboMeshA · robot explorador](https://github.com/ulys3s/pap-equipo-3-hiwonder)** | Robot omnidireccional que mapea con LiDAR, detecta objetos con YOLO y entiende voz en español **sin Internet**. Financiado por EPICS in IEEE. | ROS 2 · Jetson · YOLO · Ollama · Python |
+| 🏎️ **[NXP Cup México 2024 · 3er lugar](https://github.com/KennethC18/NXP-CUP-PUMA-2024)** | Vehículo autónomo a escala: tarjeta de control, GPS, IMU BNO055, cámara Pixy y telemetría. | C · NXP Kinetis K66 · sistemas embebidos |
+| ❤️ **[Nati App](https://github.com/ulys3s/nati-app)** | PWA para parejas a distancia en producción (itsnati.com): chat y videollamadas WebRTC, calendario, rachas, libro de cartas y un shooter 3D multijugador con servidor autoritativo. | Next.js 15 · React 19 · Supabase · Three.js |
+| 🏗️ **[ConstruyeSeguro](https://github.com/ulys3s/arquiGo)** | Plataforma para autoconstrucción segura: planos automáticos, manuales, videos y simulador de financiamiento. | Python · Flask · SQLite · PWA |
+
+---|---|---|
 | 🤖 **[RoboMeshA · robot explorador](https://github.com/ulys3s/pap-equipo-3-hiwonder)** | Robot omnidireccional que mapea con LiDAR, detecta objetos con YOLO y entiende voz en español **sin Internet**. Financiado por EPICS in IEEE. | ROS 2 · Jetson · YOLO · Ollama · Python |
 | 🏎️ **[NXP Cup México 2024 · 3er lugar](https://github.com/KennethC18/NXP-CUP-PUMA-2024)** | Vehículo autónomo a escala: tarjeta de control, GPS, IMU BNO055, cámara Pixy y telemetría. | C · NXP Kinetis K66 · sistemas embebidos |
 | 🔄 **[Migración Bizone → Odoo](https://github.com/ulys3s/bizone-odoo-migration)** | Patrón con el que migré más de 36M registros de un ERP legado a Odoo: limpieza, deduplicación por RFC, carga idempotente y conciliación. Datos ficticios. | Python · Firebird · Odoo XML-RPC · PostgreSQL |
