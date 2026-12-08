@@ -32,6 +32,7 @@
 |---|---|---|
 | 🤖 **[RoboMeshA · robot explorador](https://github.com/ulys3s/pap-equipo-3-hiwonder)** | Robot omnidireccional que mapea con LiDAR, detecta objetos con YOLO y entiende voz en español **sin Internet**. Financiado por EPICS in IEEE. | ROS 2 · Jetson · YOLO · Ollama · Python |
 | 🏎️ **[NXP Cup México 2024 · 3er lugar](https://github.com/KennethC18/NXP-CUP-PUMA-2024)** | Vehículo autónomo a escala: tarjeta de control, GPS, IMU BNO055, cámara Pixy y telemetría. | C · NXP Kinetis K66 · sistemas embebidos |
+| 🔄 **[Migración Bizone → Odoo](https://github.com/ulys3s/bizone-odoo-migration)** | Patrón con el que migré más de 36M registros de un ERP legado a Odoo: limpieza, deduplicación por RFC, carga idempotente y conciliación. Datos ficticios. | Python · Firebird · Odoo XML-RPC · PostgreSQL |
 | 💬 **[Bot de WhatsApp para pymes](https://github.com/ulys3s/nodopera-whatsapp)** | Bot que toma pedidos y agenda citas por WhatsApp y envía los prospectos por correo. | n8n · WhatsApp Cloud API · Docker · Node.js |
 | 🏗️ **[ConstruyeSeguro](https://github.com/ulys3s/arquiGo)** | Plataforma para autoconstrucción segura: planos automáticos, manuales, videos y simulador de financiamiento. | Python · Flask · SQLite · PWA |
 
